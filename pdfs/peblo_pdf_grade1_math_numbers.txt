@@ -1,0 +1,43 @@
+Peblo Sample Content – Grade 1 Mathematics
+
+Topic: Numbers, Counting and Shapes
+1. (MCQ) How many sides does a triangle have?
+A. 2
+B. 3
+C. 4
+D. 5
+Answer: 3
+2. (MCQ) Which number comes after 19?
+A. 18
+B. 20
+C. 21
+D. 17
+Answer: 20
+3. (Fill) Fill in the blank: 7 + 2 = ____.
+Answer: 9
+4. (True/False) A square has four equal sides.
+Answer: True
+5. (MCQ) Which shape is round?
+A. Square
+B. Triangle
+C. Circle
+D. Rectangle
+Answer: Circle
+6. (Fill) Fill in the blank: 10 - 4 = ____.
+Answer: 6
+7. (True/False) The number 15 is greater than 12.
+Answer: True
+8. (MCQ) Which number is the smallest?
+A. 9
+B. 4
+C. 7
+D. 6
+Answer: 4
+9. (Fill) Fill in the blank: 5 + 5 = ____.
+Answer: 10
+10. (MCQ) How many corners does a rectangle have?
+A. 2
+B. 3
+C. 4
+D. 5
+Answer: 4
